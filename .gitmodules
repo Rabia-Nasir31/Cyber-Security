@@ -1,0 +1,3 @@
+[submodule "projects/intrusion-detector"]
+	path = projects/intrusion-detector
+	url = https://github.com/Rabia-Nasir31/intrusion-detector
